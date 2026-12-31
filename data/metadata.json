@@ -1,8 +1,8 @@
 {
   "source": "https://serverapi.ir/aftadomain.php",
   "upstream": "https://afta.gov.ir/uploads/DOMAIN/AFTA_IOC_DOMAINs.txt",
-  "fetched_at": "2026-12-30T15:26:24Z",
-  "list_date": "2026-12-30",
-  "last_modified": "Wed, 30 Dec 2026 06:48:18 GMT",
-  "domain_count": 23020
+  "fetched_at": "2026-12-31T15:32:36Z",
+  "list_date": "2026-12-31",
+  "last_modified": "Thu, 31 Dec 2026 08:06:36 GMT",
+  "domain_count": 23019
 }
